@@ -63,4 +63,4 @@ Essa análise pode ajudar a:
 - Identificar possíveis riscos de cancelamento.
 
 # Endereço do dashboard publicado
-https://github.com/flaviagara/dashboard_porsche_sales.git
+ https://flaviagara.github.io/dashboard_porsche_sales/
